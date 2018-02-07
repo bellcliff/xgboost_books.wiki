@@ -1,0 +1,162 @@
+# Chapter 1  Welcome
+
+Welcome to XGBoost With Python. This book is your guide to fast gradient boosting in Python.
+You will discover the XGBoost Python library for gradient boosting and how to use it to develop
+and evaluate gradient boosting models. In this book you will discover the techniques, recipes
+and skills with XGBoost that you can then bring to your own machine learning projects.
+Gradient Boosting does have a some fascinating math under the covers, but you do not need
+to know it to be able to pick it up as a tool and wield it on important projects to deliver real
+value. From the applied perspective, gradient boosting is quite a shallow eld and a motivated
+developer can quickly pick it up and start making very real and impactful contributions. This is
+my goal for you and this book is your ticket to that outcome.
+
+## 1.1 Book Organization
+
+The tutorials in this book are divided into three parts:
+- XGBoost Basics.
+- XGBoost Advanced.
+- XGBoost Tuning.
+
+In addition to these three parts, the Conclusions part at the end of the book includes a list
+of resources for getting help and diving deeper into the eld.
+
+## 1.1.1 XGBoost Basics
+
+This part provides a gentle introduction to the XGBoost library for use with the scikit-learn
+library in Python. After completing the tutorials in this section, you will know your way around
+basic XGBoost models. Specically, this part covers:
+- A gentle introduction to the gradient boosting algorithm.
+- A gentle introduction to the XGBoost library and why it is so popular.
+- How to develop your rst XGBoost model from scratch.
+
+## 1.1. Book Organization 3
+
+- How to prepare data for use with XGBoost.
+- How to evaluate the performance of trained XGBoost models.
+- How to visualize boosted trees within an XGBoost model.
+
+## 1.1.2 XGBoost Advanced
+
+This part provides an introduction to some of the more advanced features and uses of the
+XGBoost library. After completing the tutorials in this section you will know how to implement
+some of the more advanced capabilities of gradient boosting and scale up your models for bigger
+hardware platforms. Specically, this part covers:
+
+- How to serialize trained models to le and later load and use them to make predictions.
+- How to calculate importance scores and use them for feature selection.
+- How to monitor the performance of a model during training and set conditions for early
+stopping.
+- How to harness the parallel features of the XGBoost library for training models faster.
+- How to rapidly speed up model training of XGBoost models using Amazon cloud infras-
+tructure.
+
+## 1.1.3 XGBoost Tuning
+
+This part provides tutorials detailing how to congure and tune XGBoost hyperparameters.
+After completing the tutorials in this part, you will know how to design parameter tuning
+experiments to get the most from your models. Specically, this part covers:
+ An introduction to XGBoost parameters and heuristics for good parameter values.
+ How to tune the number and size of trees in a model.
+ How to tune the learning rate and number of trees in a model.
+ How to tune the sampling rates in stochastic variation of the algorithm.
+
+## 1.1.4 Python Recipes
+
+Building up a catalog of code recipes is an important part of your XGBoost journey. Each time
+you learn about a new technique or new problem type, you should write up a short code recipe
+that demonstrates it. This will give you a starting point to use on your next machine learning
+project.
+
+As part of this book you will receive a catalog of XGBoost recipes. This includes recipes for
+all of the tutorials presented in this book. You are strongly encouraged to add to and build
+upon this catalog of recipes as you expand your use and knowledge of XGBoost in Python.
+
+
+## 1.2 Requirements For This Book
+
+## 1.2.1 Python and SciPy
+
+You do not need to be a Python expert, but it would be helpful if you knew how to install and
+setup Python and SciPy. The tutorials assume that you have a Python and SciPy environment
+available. This may be on your workstation or laptop, it may be in a VM or a Docker instance
+that you run, or it may be a server instance that you can congure in the cloud as taught in
+Part III of this book.
+
+Technical Requirements: The technical requirements for the code and tutorials in this
+book are as follows:
+- Python version 2 or 3 installed. This book was developed using Python version 2.7.11.
+ SciPy and NumPy installed. This book was developed with SciPy version 0.17.0 and
+NumPy version 1.11.0.
+- Matplotlib installed. This book was developed with Matplotlib version 1.5.1.
+- Pandas installed. This book was developed with Pandas version 0.18.0.
+- scikit-learn installed. This book was developed with scikit-learn 0.18.1.
+
+You do not need to match the version exactly, but if you are having problems running a
+specic code example, please ensure that you update to the same or higher version as the library
+specied.
+
+## 1.2.2 Machine Learning
+You do not need to be a machine learning expert, but it would be helpful if you knew how to
+navigate a small machine learning problem using scikit-learn. Basic concepts like cross-validation
+and one hot encoding used in tutorials are described, but only brie
+y. There are resources to
+go into these topics in more detail at the end of the book, but some knowledge of these areas
+might make things easier for you.
+
+## 1.2.3 Gradient Boosting
+You do not need to know the math and theory of gradient boosting algorithms, but it would be
+helpful to have some basic idea of the eld. You will get a crash course in gradient boosting
+terminology and models, but we will not go into much technical detail. Again, there will be
+resources for more information at the end of the book, but it might be helpful if you can start
+with some idea about the technical details of the technique.
+
+## 1.3 Your Outcomes From Reading This Book
+This book will lead you from being a developer who is interested in XGBoost with Python to
+a developer who has the resources and capabilities to work through a new dataset end-to-end
+using Python and develop accurate gradient boosted models. Specically, you will know:
+- How to prepare data in scikit-learn for gradient boosting.
+- How to evaluate and visualize gradient boosted models.
+- How to save and load trained gradient boosted models.
+- How to visualize, evaluate the importance of input variables.
+- How to congure and tune hyperparameters of gradient boosted models.
+
+There are a few ways you can read this book. You can dip into the tutorials as your need
+or interests motivate you. Alternatively, you can work through the book end-to-end and take
+advantage of how the tutorials build in complexity and range. I recommend the latter approach.
+
+To get the very most from this book, I recommend taking each tutorials and build upon
+them. Attempt to improve the results, apply the method to a similar but dierent problem, and
+so on. Write up what you tried or learned and share it on your blog, social media or send me an
+email at jason@MachineLearningMastery.com. This book is really what you make of it and
+by putting in a little extra, you can quickly become a true force in applied gradient boosting.
+
+This book solves a specic problem of getting you, a developer, up to speed applying XGBoost
+to your own machine learning projects in Python. As such, this book was not intended to be
+everything to everyone and it is very important to calibrate your expectations. Specically:
+ This is not a gradient boosting textbook. We will not cover the basic theory of
+how algorithms and related techniques work. There will be no equations. You are also
+expected to have some familiarity with machine learning basics, or be able to dive deeper
+into the theory yourself, if needed.
+
+ This is not a Python programming book. We will not be spending a lot of time on
+Python syntax and programming (e.g. basic programming tasks in Python). You are
+expected to already be familiar with Python or a developer who can pick up a new C-like
+language relatively quickly.
+
+You can still get a lot out of this book if you are weak in one or two of these areas, but you
+may struggle picking up the language or require some more explanation of the techniques. If
+this is the case, see the Getting More Help chapter at the end of the book and seek out a good
+companion reference text.
+
+- 1.5 Summary
+
+It is a special time right now. The tools for fast gradient boosting have never been so good and
+XGBoost is the top of the stack. The pace of change with applied machine learning feels like it
+has never been so fast, spurred by the amazing results that the methods are showing in such a
+broad range of elds. This is the start of your journey into using XGBoost and I am excited for
+you. Take your time, have fun and I'm so excited to see where you can take this amazing new
+technology.
+
+Next in Part II, you will get a gentle introduction to the gradient boosting algorithm as
+described by primary sources. This will lay the foundation for understanding and using the
+XGBoost library in Python.

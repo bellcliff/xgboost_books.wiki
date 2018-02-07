@@ -16,11 +16,13 @@ Assuming you have a working SciPy environment, XGBoost can be installed easily u
 For example:
 
 ~~~
+
 sudo pip install xgboost
 Listing 4.1: Install XGBoost using pip.
 To update your installation of XGBoost you can type:
 sudo pip install --upgrade xgboost
 Listing 4.2: Update XGBoost using pip.
+
 ~~~
 
 An alternate way to install XGBoost if you cannot use pip or you want to run the latest code
@@ -29,6 +31,7 @@ build and installation. For example to build XGBoost without multithreading on M
 (with GCC already installed via macports or homebrew), you can type:
 
 ~~~
+
 git clone --recursive https://github.com/dmlc/xgboost
 cd xgboost
 cp make/minimum.mk ./config.mk
@@ -36,6 +39,7 @@ make -j4
 cd python-package
 sudo python setup.py install
 Listing 4.3: Build and Install XGBoost on Mac OS X.
+
 ~~~
 
 Below are some resources to help you with the installation of the XGBoost library on your
@@ -62,12 +66,14 @@ problem for the XGBoost algorithm because it is a relatively small dataset and a
 to model.
 
 ~~~
+
 6,148,72,35,0,33.6,0.627,50,1
 1,85,66,29,0,26.6,0.351,31,0
 8,183,64,0,0,23.3,0.672,32,1
 1,89,66,23,94,28.1,0.167,21,0
 0,137,40,35,168,43.1,2.288,33,1
 Listing 4.4: Sample of the Pima Indians dataset.
+
 ~~~
 
 Download this dataset2 and place it into your current working directory with the le name

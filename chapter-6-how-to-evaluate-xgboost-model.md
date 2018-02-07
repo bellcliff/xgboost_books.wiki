@@ -5,6 +5,7 @@ This can be achieved using statistical techniques where the training dataset is 
 to estimate the performance of the model on new and unseen data. In this tutorial you will
 discover how you can evaluate the performance of your gradient boosting models with XGBoost
 in Python. After completing this tutorial, you will know.
+
 - How to evaluate the performance of your XGBoost models using train and test datasets.
 - How to evaluate the performance of your XGBoost models using k-fold cross-validation.
 

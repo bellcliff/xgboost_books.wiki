@@ -5,6 +5,7 @@ automatically provide estimates of feature importance from a trained predictive 
 tutorial you will discover how you can estimate the importance of features for a predictive
 modeling problem using the XGBoost library in Python. After reading this tutorial you will
 know:
+
 - How feature importance is calculated using the gradient boosting algorithm.
 - How to plot feature importance in Python calculated by the XGBoost model.
 - How to use feature importance calculated by XGBoost to perform feature selection.
